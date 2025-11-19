@@ -1,0 +1,127 @@
+########################################
+### NODE / JAVASCRIPT / REACT
+########################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+.cache/
+.next/
+.expo/
+.expo-shared/
+
+########################################
+### REACT NATIVE
+########################################
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+*.keystore
+*.jks
+
+# iOS
+ios/Pods/
+ios/build/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdatad
+DerivedData/
+
+# Metro / Packager
+.expo/
+.expo-shared/
+.expo/*
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+########################################
+### KOTLIN BACKEND (Gradle/Maven)
+########################################
+# Compiled classes
+*.class
+
+# Kotlin compiler & output
+.kotlin/
+kotlinc/
+kotlin-build/
+
+# Build directories
+**/build/
+!**/src/**/build/
+
+# Gradle
+.gradle/
+gradle-app.setting
+gradle-task-name-cache
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Maven
+target/
+
+# Java package files
+*.jar
+*.war
+*.ear
+*.nar
+
+########################################
+### LOGS
+########################################
+*.log
+logs/
+log/
+
+########################################
+### IDE / EDITORS
+########################################
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# Eclipse
+.project
+.classpath
+
+########################################
+### ENV / SECRETS
+########################################
+.env
+.env.*
+frontend/.env
+frontend/env.example
+*.db
+*.sqlite*
+*.h2.db
+secret.key
+
+########################################
+### ARCHIVES / PACKAGES
+########################################
+*.zip
+*.tar.gz
+*.rar
+
+########################################
+### OS FILES
+########################################
+.DS_Store
+Thumbs.db
+
+########################################
+### VM CRASH LOGS
+########################################
+hs_err_pid*
+replay_pid*

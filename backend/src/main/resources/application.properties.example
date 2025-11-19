@@ -1,0 +1,81 @@
+# Example application.properties for FitFlip Backend
+# Copy this file to application.properties and update the values
+
+# Server Configuration
+server.port=8080
+server.servlet.context-path=/
+
+# Database Configuration
+spring.datasource.url=jdbc:postgresql://localhost:5432/fitflip?sslmode=disable
+spring.datasource.username=postgres
+spring.datasource.password=your_password_here
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# JPA Configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+
+# Storage Configuration - CRITICAL FOR PHOTO UPLOADS
+# Set these to absolute paths on your system
+storage.localPath=/absolute/path/to/storage
+storage.baseUrl=http://localhost:8080/static
+
+# VTON Configuration
+vton.segmind.apiKey=your_segmind_api_key_here
+
+# Security Configuration
+spring.security.user.name=admin
+spring.security.user.password=admin123
+
+# Mail Configuration
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=your-email@gmail.com
+spring.mail.password=your-app-password
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+
+# CORS Configuration
+spring.web.cors.allowed-origins=http://localhost:3000,http://localhost:5173,http://127.0.0.1:3000,http://127.0.0.1:5173
+spring.web.cors.allowed-methods=GET,POST,PUT,DELETE,OPTIONS
+spring.web.cors.allowed-headers=*
+spring.web.cors.allow-credentials=true
+
+# Payment Gateway Configuration
+payment.stripe.secret-key=sk_test_your_stripe_secret_key
+payment.stripe.publishable-key=pk_test_your_stripe_publishable_key
+payment.esewa.secret-key=your_esewa_secret_key
+payment.esewa.merchant-id=your_esewa_merchant_id
+payment.khalti.secret-key=your_khalti_secret_key
+payment.khalti.public-key=your_khalti_public_key
+
+# Notification Configuration
+notification.fcm.server-key=your_fcm_server_key
+notification.fcm.project-id=your_firebase_project_id
+notification.sendgrid.api-key=your_sendgrid_api_key
+notification.from-email=noreply@fitflip.com
+
+# Logging Configuration
+logging.level.com.fitflip=DEBUG
+logging.level.org.springframework.web=DEBUG
+logging.level.org.hibernate.SQL=DEBUG
+logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE
+logging.level.org.springframework.web.multipart=DEBUG
+logging.pattern.console=%d{yyyy-MM-dd HH:mm:ss} - %msg%n
+logging.pattern.file=%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n
+logging.file.name=logs/fitflip-backend.log
+
+# Management and Monitoring
+management.endpoints.web.exposure.include=health,info,metrics,prometheus
+management.endpoint.health.show-details=always
+management.info.env.enabled=true
+
+# Application Info
+info.app.name=FitFlip Backend
+info.app.description=Backend for FitFlip virtual try-on fashion app
+info.app.version=1.0.0
+info.app.encoding=UTF-8
+info.app.java.version=17
+
